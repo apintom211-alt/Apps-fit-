@@ -1,0 +1,6 @@
+{
+  "name": "Athletic Pro AI",
+  "description": "Sistema inteligente de entrenamiento, fuerza, acondicionamiento físico y recomposición corporal basado en ciencia del deporte.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
